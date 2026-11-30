@@ -1,0 +1,839 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zentra.lk — Beyond Ordinary. | Custom Gifts & Printing Sri Lanka</title>
+    <meta name="description" content="Thoughtfully curated gift boxes, birthday packs, notebooks, pens, custom mugs, and T-shirt printing in Sri Lanka. Zentra.lk — Beyond Ordinary.">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        navy: {
+                            DEFAULT: '#0B1F3A',
+                            light: '#15325B',
+                            dark: '#061224',
+                        },
+                        coral: {
+                            DEFAULT: '#F26444',
+                            hover: '#E05232',
+                            light: '#FFF1EE',
+                        },
+                        surface: '#F8FAFC',
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        heading: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="bg-white text-slate-800 font-sans antialiased selection:bg-coral selection:text-white">
+
+    <!-- =====================================================================
+         1. STICKY NAVIGATION BAR
+    ====================================================================== -->
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-slate-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                
+                <!-- Custom SVG Brand Logo -->
+                <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+                    <!-- Stylized Geometric 'Z' with Gift Ribbon & Pen Nib Motif -->
+                    <div class="w-11 h-11 rounded-xl bg-surface border border-slate-200/80 flex items-center justify-center shadow-xs group-hover:scale-105 transition-transform duration-200">
+                        <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <!-- Top bar of Z -->
+                            <path d="M14 14H50L44 22H14V14Z" fill="#0B1F3A"/>
+                            <!-- Bottom bar of Z -->
+                            <path d="M20 42H50V50H14L20 42Z" fill="#0B1F3A"/>
+                            <!-- Diagonal Pen Nib Shaft -->
+                            <path d="M43 18L49 24L25 48L17 50L19 42L43 18Z" fill="#0B1F3A"/>
+                            <!-- Pen Nib Detail Line -->
+                            <path d="M18 49L24 43" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+                            <circle cx="25.5" cy="41.5" r="1.5" fill="#FFFFFF"/>
+                            <!-- Coral Gift Ribbon Bow -->
+                            <path d="M32 29C28 24 22 25 23 30C24 33 29 32 32 29Z" fill="#F26444"/>
+                            <path d="M32 29C36 24 42 25 41 30C40 33 35 32 32 29Z" fill="#F26444"/>
+                            <path d="M31 30L26 38L30 37L32 31Z" fill="#F26444"/>
+                            <path d="M33 30L38 38L34 37L32 31Z" fill="#F26444"/>
+                            <circle cx="32" cy="29.5" r="2.2" fill="#0B1F3A"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="font-heading font-extrabold text-xl tracking-tight text-navy leading-none">
+                            Zentra<span class="text-coral">.lk</span>
+                        </span>
+                        <span class="text-[10px] font-bold tracking-[0.2em] text-coral uppercase mt-1">
+                            Beyond Ordinary
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Desktop Navigation Links -->
+                <nav class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="text-sm font-medium text-slate-600 hover:text-navy transition-colors">Home</a>
+                    <a href="#products" class="text-sm font-medium text-slate-600 hover:text-navy transition-colors">Products</a>
+                    <a href="#custom-order" class="text-sm font-medium text-slate-600 hover:text-navy transition-colors">Custom Order</a>
+                    <a href="#why-zentra" class="text-sm font-medium text-slate-600 hover:text-navy transition-colors">Why Zentra</a>
+                    <a href="#contact" class="text-sm font-medium text-slate-600 hover:text-navy transition-colors">Contact</a>
+                </nav>
+
+                <!-- Desktop WhatsApp CTA + Mobile Menu Button -->
+                <div class="flex items-center gap-3">
+                    <a href="https://wa.me/94768059899?text=Hi%20Zentra.lk!%20I%20would%20like%20to%20inquire%20about%20your%20custom%20gifts%20and%20printing%20services." 
+                       target="_blank" rel="noopener noreferrer"
+                       class="hidden sm:inline-flex items-center gap-2 bg-coral hover:bg-coral-hover text-white font-semibold text-sm px-5 py-2.5 rounded-xl shadow-sm hover:shadow transition-all duration-200">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                        Order on WhatsApp
+                    </a>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu"
+                            class="md:hidden p-2.5 rounded-xl text-navy hover:bg-slate-100 focus:outline-none">
+                        <svg id="menu-icon-open" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                        <svg id="menu-icon-close" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Navigation -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-slate-100 px-4 pt-3 pb-6 space-y-2 shadow-lg">
+            <a href="#home" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-surface hover:text-navy">Home</a>
+            <a href="#products" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-surface hover:text-navy">Products</a>
+            <a href="#custom-order" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-surface hover:text-navy">Custom Order</a>
+            <a href="#why-zentra" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-surface hover:text-navy">Why Zentra</a>
+            <a href="#contact" class="mobile-nav-link block px-4 py-3 rounded-xl text-base font-medium text-slate-700 hover:bg-surface hover:text-navy">Contact</a>
+            <div class="pt-2">
+                <a href="https://wa.me/94768059899?text=Hi%20Zentra.lk!%20I%20would%20like%20to%20place%20an%20order." 
+                   target="_blank" rel="noopener noreferrer"
+                   class="w-full flex items-center justify-center gap-2 bg-coral hover:bg-coral-hover text-white font-semibold py-3.5 rounded-xl shadow-sm">
+                    Order on WhatsApp (076 805 9899)
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- =====================================================================
+         2. HERO SECTION
+    ====================================================================== -->
+    <section id="home" class="relative overflow-hidden bg-gradient-to-b from-surface to-white pt-12 pb-20 lg:pt-20 lg:pb-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+                
+                <!-- Left Column: Brand Copy & CTAs -->
+                <div class="lg:col-span-6 text-center lg:text-left space-y-6">
+                    <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-coral-light border border-coral/20 text-coral text-xs font-bold tracking-wider uppercase">
+                        <span class="w-2 h-2 rounded-full bg-coral animate-pulse"></span>
+                        Custom Gifting & Personalization Studio
+                    </div>
+                    
+                    <h1 class="font-heading font-extrabold text-4xl sm:text-5xl lg:text-[3.4rem] text-navy tracking-tight leading-[1.12]">
+                        Zentra.lk — <br class="hidden sm:inline">
+                        <span class="text-coral">Beyond Ordinary.</span>
+                    </h1>
+                    
+                    <p class="text-base sm:text-lg text-slate-600 max-w-xl mx-auto lg:mx-0 leading-relaxed">
+                        Thoughtfully curated gift boxes, birthday packs, and custom-printed essentials crafted to make every moment memorable.
+                    </p>
+                    
+                    <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 pt-2">
+                        <a href="#products" 
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-navy hover:bg-navy-light text-white font-semibold px-7 py-4 rounded-2xl shadow-md hover:shadow-lg transition-all duration-200">
+                            Explore Collection
+                            <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/94768059899?text=Hi%20Zentra.lk!%20I%20want%20to%20customize%20a%20gift%20/%20order." 
+                           target="_blank" rel="noopener noreferrer"
+                           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-coral-light text-navy border-2 border-navy/15 hover:border-coral font-semibold px-7 py-3.5 rounded-2xl transition-all duration-200">
+                            <svg class="w-5 h-5 text-coral fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                            Customize on WhatsApp
+                        </a>
+                    </div>
+
+                    <!-- Trust Strip -->
+                    <div class="pt-4 flex flex-wrap items-center justify-center lg:justify-start gap-6 text-xs font-medium text-slate-500">
+                        <span class="flex items-center gap-1.5">
+                            <svg class="w-4 h-4 text-coral" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            100% Personalized
+                        </span>
+                        <span class="flex items-center gap-1.5">
+                            <svg class="w-4 h-4 text-coral" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Islandwide Delivery
+                        </span>
+                        <span class="flex items-center gap-1.5">
+                            <svg class="w-4 h-4 text-coral" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M16.707 5.293a1 1 0 010 1.414l-8 8a1 1 0 01-1.414 0l-4-4a1 1 0 011.414-1.414L8 12.586l7.293-7.293a1 1 0 011.414 0z" clip-rule="evenodd"/></svg>
+                            Fast WhatsApp Ordering
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Right Column: Visual Hero Showcase Card (Custom SVG/CSS Art) -->
+                <div class="lg:col-span-6">
+                    <div class="relative mx-auto max-w-lg lg:max-w-none">
+                        <!-- Decorative Soft Blur Backdrop -->
+                        <div class="absolute -inset-4 bg-gradient-to-tr from-navy/10 via-coral/15 to-transparent rounded-3xl blur-2xl"></div>
+                        
+                        <div class="relative bg-white rounded-3xl border border-slate-200/80 shadow-xl p-6 sm:p-8 overflow-hidden">
+                            <!-- Top Card Bar -->
+                            <div class="flex items-center justify-between border-b border-slate-100 pb-4 mb-6">
+                                <div class="flex items-center gap-2">
+                                    <span class="w-3 h-3 rounded-full bg-coral"></span>
+                                    <span class="w-3 h-3 rounded-full bg-navy"></span>
+                                    <span class="w-3 h-3 rounded-full bg-slate-200"></span>
+                                </div>
+                                <span class="text-xs font-semibold text-slate-400 tracking-wider uppercase">Curated Collection</span>
+                            </div>
+
+                            <!-- Custom SVG Illustration of Gift Box, Notebook, Mug & Tee -->
+                            <div class="bg-surface rounded-2xl p-6 flex items-center justify-center">
+                                <svg viewBox="0 0 420 260" class="w-full h-auto max-h-64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <!-- Subtle Floor Shadow -->
+                                    <ellipse cx="210" cy="232" rx="175" ry="14" fill="#E2E8F0"/>
+
+                                    <!-- Custom T-Shirt (Back Right) -->
+                                    <g transform="translate(245, 36)">
+                                        <path d="M35 12L10 28L22 48L36 40V118H104V40L118 48L130 28L105 12C98 22 84 26 70 26C56 26 42 22 35 12Z" fill="#0B1F3A"/>
+                                        <path d="M52 14C58 20 82 20 88 14" stroke="#F26444" stroke-width="3" stroke-linecap="round"/>
+                                        <!-- Mini Z Emblem on Tee -->
+                                        <rect x="76" y="48" width="16" height="16" rx="4" fill="#15325B"/>
+                                        <path d="M80 53H88L80 59H88" stroke="#F26444" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </g>
+
+                                    <!-- Luxury Navy Gift Box with Coral Ribbon (Left/Center) -->
+                                    <g transform="translate(42, 74)">
+                                        <!-- Box Base -->
+                                        <rect x="12" y="42" width="136" height="104" rx="8" fill="#0B1F3A"/>
+                                        <!-- Box Lid -->
+                                        <rect x="6" y="26" width="148" height="22" rx="6" fill="#15325B"/>
+                                        <!-- Vertical Coral Ribbon -->
+                                        <rect x="68" y="26" width="24" height="120" fill="#F26444"/>
+                                        <!-- Horizontal Coral Ribbon on Lid -->
+                                        <rect x="6" y="33" width="148" height="8" fill="#F26444" fill-opacity="0.85"/>
+                                        <!-- Ribbon Bow Loops -->
+                                        <path d="M80 26C62 4 38 10 44 24C48 31 68 28 80 26Z" fill="#F26444"/>
+                                        <path d="M80 26C98 4 122 10 116 24C112 31 92 28 80 26Z" fill="#F26444"/>
+                                        <circle cx="80" cy="25" r="6" fill="#0B1F3A"/>
+                                        <!-- Gift Tag -->
+                                        <path d="M104 48L124 68L114 78L94 58V48H104Z" fill="#FFFFFF"/>
+                                        <circle cx="101" cy="55" r="2" fill="#F26444"/>
+                                    </g>
+
+                                    <!-- Custom Notebook & Pen (Front Right) -->
+                                    <g transform="translate(275, 136)">
+                                        <rect x="0" y="0" width="76" height="94" rx="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="3"/>
+                                        <!-- Elastic Band -->
+                                        <rect x="54" y="0" width="8" height="94" fill="#F26444"/>
+                                        <!-- Notebook Lines -->
+                                        <rect x="14" y="22" width="28" height="5" rx="2.5" fill="#0B1F3A"/>
+                                        <rect x="14" y="33" width="20" height="4" rx="2" fill="#94A3B8"/>
+                                        <!-- Sleek Pen -->
+                                        <rect x="86" y="10" width="8" height="74" rx="4" fill="#0B1F3A"/>
+                                        <path d="M86 84L90 94L94 84H86Z" fill="#F26444"/>
+                                        <rect x="92" y="20" width="3" height="22" rx="1.5" fill="#F26444"/>
+                                    </g>
+
+                                    <!-- Ceramic Custom Mug (Front Center) -->
+                                    <g transform="translate(186, 152)">
+                                        <!-- Mug Handle -->
+                                        <path d="M62 18H72C79.732 18 86 24.268 86 32V48C86 55.732 79.732 62 72 62H62" stroke="#0B1F3A" stroke-width="7" stroke-linecap="round"/>
+                                        <!-- Mug Body -->
+                                        <rect x="6" y="8" width="58" height="68" rx="10" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="3"/>
+                                        <!-- Coral Accent Rim -->
+                                        <path d="M8 14H62" stroke="#F26444" stroke-width="3"/>
+                                        <!-- Z Motif on Mug -->
+                                        <path d="M27 32H43L27 48H43" stroke="#0B1F3A" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                        <circle cx="35" cy="56" r="2.5" fill="#F26444"/>
+                                    </g>
+                                </svg>
+                            </div>
+
+                            <!-- Bottom Caption inside Hero Card -->
+                            <div class="mt-6 flex flex-wrap items-center justify-between gap-4">
+                                <div>
+                                    <p class="font-heading font-bold text-navy text-base">Gift Boxes • Mugs • Tees • Stationery</p>
+                                    <p class="text-xs text-slate-500 mt-0.5">Tailored for birthdays, milestones & corporate gifting</p>
+                                </div>
+                                <a href="#custom-order" class="text-xs font-bold text-coral hover:text-coral-hover flex items-center gap-1">
+                                    Build Custom Pack
+                                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"/></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         3. PRODUCT CATEGORIES / SHOWCASE GRID
+    ====================================================================== -->
+    <section id="products" class="py-20 bg-white border-t border-slate-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <!-- Section Header -->
+            <div class="text-center max-w-2xl mx-auto mb-12">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-coral">Our Collection</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy mt-2">
+                    Crafted to Impress
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    Browse our signature categories. Every piece can be customized with your names, logos, colors, and personal messages.
+                </p>
+            </div>
+
+            <!-- Interactive Category Filter Tabs -->
+            <div class="flex flex-wrap items-center justify-center gap-2.5 mb-12" role="tablist" aria-label="Product Categories">
+                <button type="button" data-filter="all" class="filter-btn active px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-navy text-white shadow-xs">
+                    All Items
+                </button>
+                <button type="button" data-filter="gift-boxes" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-surface text-slate-600 hover:bg-slate-200/70">
+                    Gift Boxes
+                </button>
+                <button type="button" data-filter="stationery" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-surface text-slate-600 hover:bg-slate-200/70">
+                    Stationery
+                </button>
+                <button type="button" data-filter="custom-printing" class="filter-btn px-5 py-2.5 rounded-xl text-sm font-semibold transition-all bg-surface text-slate-600 hover:bg-slate-200/70">
+                    Custom Printing
+                </button>
+            </div>
+
+            <!-- Product Grid (6 Cards) -->
+            <div id="product-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+
+                <!-- Card 1: Signature Gift Boxes -->
+                <article data-category="gift-boxes" class="product-card group bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="h-52 bg-gradient-to-br from-navy to-navy-light p-6 flex items-center justify-center relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-white/15 backdrop-blur-xs text-white text-[11px] font-semibold px-3 py-1 rounded-full">
+                            Gift Boxes
+                        </span>
+                        <!-- Gift Box Vector Icon -->
+                        <svg class="w-24 h-24 group-hover:scale-110 transition-transform duration-300" viewBox="0 0 96 96" fill="none">
+                            <rect x="18" y="38" width="60" height="44" rx="6" fill="#FFFFFF"/>
+                            <rect x="14" y="28" width="68" height="12" rx="4" fill="#F8FAFC"/>
+                            <rect x="43" y="28" width="10" height="54" fill="#F26444"/>
+                            <path d="M48 28C38 14 24 18 28 26C31 30 41 29 48 28Z" fill="#F26444"/>
+                            <path d="M48 28C58 14 72 18 68 26C65 30 55 29 48 28Z" fill="#F26444"/>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-heading font-bold text-xl text-navy">Signature Gift Boxes</h3>
+                            <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                                Curated luxury gift boxes wrapped in satin ribbons, tailored for anniversaries, graduations, and special surprises.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Pricing</span>
+                                <span class="inline-block bg-coral-light text-coral font-bold text-xs px-3 py-1 rounded-lg">
+                                    DM / WhatsApp for Price
+                                </span>
+                            </div>
+                            <a href="https://wa.me/94768059899?text=Hi%20Zentra.lk!%20I%20would%20like%20to%20inquire%20about%20prices%20and%20options%20for%20Signature%20Gift%20Boxes."
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-coral text-white font-semibold text-sm py-3.5 px-4 rounded-xl transition-colors duration-200">
+                                Inquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 2: Birthday Gift Packs -->
+                <article data-category="gift-boxes" class="product-card group bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="h-52 bg-gradient-to-br from-coral to-[#D94E30] p-6 flex items-center justify-center relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-navy/25 backdrop-blur-xs text-white text-[11px] font-semibold px-3 py-1 rounded-full">
+                            Gift Boxes
+                        </span>
+                        <!-- Birthday Pack Vector Icon -->
+                        <svg class="w-24 h-24 group-hover:scale-110 transition-transform duration-300" viewBox="0 0 96 96" fill="none">
+                            <rect x="20" y="42" width="56" height="38" rx="6" fill="#0B1F3A"/>
+                            <rect x="16" y="32" width="64" height="12" rx="4" fill="#15325B"/>
+                            <rect x="44" y="32" width="8" height="48" fill="#FFFFFF"/>
+                            <!-- Sparkles / Celebration -->
+                            <circle cx="32" cy="20" r="3" fill="#FFFFFF"/>
+                            <circle cx="64" cy="18" r="3.5" fill="#FFFFFF"/>
+                            <path d="M48 12V24M42 18H54" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-heading font-bold text-xl text-navy">Birthday Gift Packs</h3>
+                            <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                                Complete birthday celebration sets combining custom keepsakes, greeting cards, and personalized treats for loved ones.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Pricing</span>
+                                <span class="inline-block bg-coral-light text-coral font-bold text-xs px-3 py-1 rounded-lg">
+                                    DM / WhatsApp for Price
+                                </span>
+                            </div>
+                            <a href="https://wa.me/94768059899?text=Hi%20Zentra.lk!%20I%20would%20like%20to%20inquire%20about%20prices%20and%20options%20for%20Birthday%20Gift%20Packs."
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-coral text-white font-semibold text-sm py-3.5 px-4 rounded-xl transition-colors duration-200">
+                                Inquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 3: Custom Notebooks & Pens -->
+                <article data-category="stationery" class="product-card group bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="h-52 bg-surface p-6 flex items-center justify-center relative overflow-hidden border-b border-slate-100">
+                        <span class="absolute top-4 left-4 bg-navy text-white text-[11px] font-semibold px-3 py-1 rounded-full">
+                            Stationery
+                        </span>
+                        <!-- Notebook & Pen Vector Icon -->
+                        <svg class="w-24 h-24 group-hover:scale-110 transition-transform duration-300" viewBox="0 0 96 96" fill="none">
+                            <rect x="20" y="16" width="44" height="64" rx="6" fill="#0B1F3A"/>
+                            <rect x="52" y="16" width="5" height="64" fill="#F26444"/>
+                            <rect x="28" y="28" width="18" height="4" rx="2" fill="#FFFFFF"/>
+                            <rect x="28" y="36" width="12" height="3" rx="1.5" fill="#94A3B8"/>
+                            <!-- Pen -->
+                            <rect x="72" y="20" width="6" height="52" rx="3" fill="#0B1F3A"/>
+                            <path d="M72 72L75 80L78 72H72Z" fill="#F26444"/>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-heading font-bold text-xl text-navy">Custom Notebooks & Pens</h3>
+                            <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                                Sleek hardcover notebooks and matte metal pens engraved or printed with names, initials, or company branding.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Pricing</span>
+                                <span class="inline-block bg-coral-light text-coral font-bold text-xs px-3 py-1 rounded-lg">
+                                    DM / WhatsApp for Price
+                                </span>
+                            </div>
+                            <a href="https://wa.me/94768059899?text=Hi%20Zentra.lk!%20I%20would%20like%20to%20inquire%20about%20prices%20and%20options%20for%20Custom%20Notebooks%20%26%20Pens."
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-coral text-white font-semibold text-sm py-3.5 px-4 rounded-xl transition-colors duration-200">
+                                Inquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 4: Mug Customization -->
+                <article data-category="custom-printing" class="product-card group bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="h-52 bg-surface p-6 flex items-center justify-center relative overflow-hidden border-b border-slate-100">
+                        <span class="absolute top-4 left-4 bg-coral text-white text-[11px] font-semibold px-3 py-1 rounded-full">
+                            Custom Printing
+                        </span>
+                        <!-- Mug Vector Icon -->
+                        <svg class="w-24 h-24 group-hover:scale-110 transition-transform duration-300" viewBox="0 0 96 96" fill="none">
+                            <path d="M62 32H70C75.5228 32 80 36.4772 80 42V54C80 59.5228 75.5228 64 70 64H62" stroke="#0B1F3A" stroke-width="6" stroke-linecap="round"/>
+                            <rect x="20" y="24" width="44" height="52" rx="8" fill="#FFFFFF" stroke="#0B1F3A" stroke-width="4"/>
+                            <path d="M35 42H49L35 56H49" stroke="#F26444" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-heading font-bold text-xl text-navy">Mug Customization</h3>
+                            <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                                High-quality ceramic, inner-color, and heat-sensitive magic mugs printed with your favorite photos, quotes, or artwork.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Pricing</span>
+                                <span class="inline-block bg-coral-light text-coral font-bold text-xs px-3 py-1 rounded-lg">
+                                    DM / WhatsApp for Price
+                                </span>
+                            </div>
+                            <a href="https://wa.me/94768059899?text=Hi%20Zentra.lk!%20I%20would%20like%20to%20inquire%20about%20prices%20and%20options%20for%20Mug%20Customization."
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-coral text-white font-semibold text-sm py-3.5 px-4 rounded-xl transition-colors duration-200">
+                                Inquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 5: T-Shirt Printing -->
+                <article data-category="custom-printing" class="product-card group bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="h-52 bg-gradient-to-br from-navy to-navy-light p-6 flex items-center justify-center relative overflow-hidden">
+                        <span class="absolute top-4 left-4 bg-coral text-white text-[11px] font-semibold px-3 py-1 rounded-full">
+                            Custom Printing
+                        </span>
+                        <!-- T-Shirt Vector Icon -->
+                        <svg class="w-24 h-24 group-hover:scale-110 transition-transform duration-300" viewBox="0 0 96 96" fill="none">
+                            <path d="M32 20L14 32L22 46L32 40V76H64V40L74 46L82 32L64 20C59 26 53 28 48 28C43 28 37 26 32 20Z" fill="#FFFFFF"/>
+                            <path d="M42 44H54L42 56H54" stroke="#F26444" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-heading font-bold text-xl text-navy">T-Shirt Printing</h3>
+                            <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                                Comfortable, durable cotton tees with sharp, long-lasting custom prints for couples, events, teams, or personal wear.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Pricing</span>
+                                <span class="inline-block bg-coral-light text-coral font-bold text-xs px-3 py-1 rounded-lg">
+                                    DM / WhatsApp for Price
+                                </span>
+                            </div>
+                            <a href="https://wa.me/94768059899?text=Hi%20Zentra.lk!%20I%20would%20like%20to%20inquire%20about%20prices%20and%20options%20for%20T-Shirt%20Printing."
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-coral text-white font-semibold text-sm py-3.5 px-4 rounded-xl transition-colors duration-200">
+                                Inquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Card 6: Corporate & Event Packs -->
+                <article data-category="stationery" class="product-card group bg-white rounded-3xl border border-slate-200/80 overflow-hidden shadow-xs hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col">
+                    <div class="h-52 bg-surface p-6 flex items-center justify-center relative overflow-hidden border-b border-slate-100">
+                        <span class="absolute top-4 left-4 bg-navy text-white text-[11px] font-semibold px-3 py-1 rounded-full">
+                            Corporate & Bulk
+                        </span>
+                        <!-- Corporate Pack Vector Icon -->
+                        <svg class="w-24 h-24 group-hover:scale-110 transition-transform duration-300" viewBox="0 0 96 96" fill="none">
+                            <rect x="18" y="30" width="60" height="46" rx="8" fill="#0B1F3A"/>
+                            <path d="M36 30V24C36 20.6863 38.6863 18 42 18H54C57.3137 18 60 20.6863 60 24V30" stroke="#F26444" stroke-width="4"/>
+                            <rect x="42" y="46" width="12" height="10" rx="2" fill="#F26444"/>
+                            <path d="M18 50H42M54 50H78" stroke="#15325B" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <div class="p-6 flex-1 flex flex-col justify-between">
+                        <div>
+                            <h3 class="font-heading font-bold text-xl text-navy">Corporate & Event Packs</h3>
+                            <p class="text-slate-600 text-sm mt-2 leading-relaxed">
+                                Tailored welcome kits, branded stationery sets, and custom event giveaways designed to elevate your organization's identity.
+                            </p>
+                        </div>
+                        <div class="mt-6 pt-4 border-t border-slate-100">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="text-xs font-semibold uppercase tracking-wider text-slate-400">Pricing</span>
+                                <span class="inline-block bg-coral-light text-coral font-bold text-xs px-3 py-1 rounded-lg">
+                                    DM / WhatsApp for Price
+                                </span>
+                            </div>
+                            <a href="https://wa.me/94768059899?text=Hi%20Zentra.lk!%20I%20would%20like%20to%20inquire%20about%20prices%20and%20options%20for%20Corporate%20%26%20Event%20Packs."
+                               target="_blank" rel="noopener noreferrer"
+                               class="w-full inline-flex items-center justify-center gap-2 bg-navy hover:bg-coral text-white font-semibold text-sm py-3.5 px-4 rounded-xl transition-colors duration-200">
+                                Inquire on WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         4. INTERACTIVE CUSTOM ORDER BUILDER / INQUIRY SECTION
+    ====================================================================== -->
+    <section id="custom-order" class="py-20 bg-surface border-t border-slate-200/70">
+        <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="bg-white rounded-3xl shadow-xl border border-slate-200/80 overflow-hidden">
+                <div class="grid grid-cols-1 lg:grid-cols-12">
+                    
+                    <!-- Left Info Banner -->
+                    <div class="lg:col-span-5 bg-navy text-white p-8 sm:p-10 flex flex-col justify-between">
+                        <div>
+                            <span class="inline-block bg-coral text-white text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full">
+                                Custom Order Builder
+                            </span>
+                            <h2 class="font-heading font-extrabold text-2xl sm:text-3xl mt-4 leading-snug">
+                                Have a Custom Idea in Mind?
+                            </h2>
+                            <p class="text-slate-300 text-sm mt-3 leading-relaxed">
+                                Fill in your requirements here and send them directly to our WhatsApp team. We will share mockups, options, and exact pricing right away!
+                            </p>
+
+                            <ul class="mt-8 space-y-4 text-sm text-slate-200">
+                                <li class="flex items-start gap-3">
+                                    <span class="w-6 h-6 rounded-full bg-coral/20 text-coral flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">1</span>
+                                    <span>Choose your product category & occasion</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-6 h-6 rounded-full bg-coral/20 text-coral flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">2</span>
+                                    <span>Add names, text, or color preferences</span>
+                                </li>
+                                <li class="flex items-start gap-3">
+                                    <span class="w-6 h-6 rounded-full bg-coral/20 text-coral flex items-center justify-center font-bold text-xs shrink-0 mt-0.5">3</span>
+                                    <span>Send straight to WhatsApp (+94 76 805 9899)</span>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-10 pt-6 border-t border-white/10">
+                            <p class="text-xs text-slate-400">Direct WhatsApp Hotline</p>
+                            <p class="font-heading font-bold text-lg text-white mt-0.5">+94 76 805 9899</p>
+                        </div>
+                    </div>
+
+                    <!-- Right Form Column -->
+                    <div class="lg:col-span-7 p-8 sm:p-10">
+                        <form id="whatsapp-order-form" class="space-y-5">
+                            
+                            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+                                <!-- Product Category -->
+                                <div>
+                                    <label for="order-category" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">
+                                        Product Category *
+                                    </label>
+                                    <select id="order-category" required
+                                            class="w-full rounded-xl border border-slate-300 bg-surface px-4 py-3 text-sm text-navy font-medium focus:border-coral focus:bg-white focus:outline-none focus:ring-2 focus:ring-coral/20">
+                                        <option value="Signature Gift Box">Signature Gift Box</option>
+                                        <option value="Birthday Gift Pack">Birthday Gift Pack</option>
+                                        <option value="Notebook & Pen">Custom Notebook & Pen</option>
+                                        <option value="Custom Mug">Custom Mug</option>
+                                        <option value="Custom T-Shirt">Custom T-Shirt</option>
+                                        <option value="Corporate / Event Pack">Corporate / Event Pack</option>
+                                        <option value="Other Custom Item">Other Custom Item</option>
+                                    </select>
+                                </div>
+
+                                <!-- Occasion / Purpose -->
+                                <div>
+                                    <label for="order-occasion" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">
+                                        Occasion / Purpose
+                                    </label>
+                                    <select id="order-occasion"
+                                            class="w-full rounded-xl border border-slate-300 bg-surface px-4 py-3 text-sm text-navy font-medium focus:border-coral focus:bg-white focus:outline-none focus:ring-2 focus:ring-coral/20">
+                                        <option value="Birthday">Birthday</option>
+                                        <option value="Anniversary">Anniversary</option>
+                                        <option value="Corporate / Event">Corporate / Event</option>
+                                        <option value="Personal Gift">Personal Gift</option>
+                                        <option value="Other">Other</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                                <!-- Quantity -->
+                                <div>
+                                    <label for="order-quantity" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">
+                                        Quantity *
+                                    </label>
+                                    <input type="number" id="order-quantity" min="1" value="1" required
+                                           class="w-full rounded-xl border border-slate-300 bg-surface px-4 py-3 text-sm text-navy font-medium focus:border-coral focus:bg-white focus:outline-none focus:ring-2 focus:ring-coral/20">
+                                </div>
+
+                                <!-- Customer Name -->
+                                <div class="sm:col-span-2">
+                                    <label for="order-name" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">
+                                        Your Name *
+                                    </label>
+                                    <input type="text" id="order-name" placeholder="e.g., Kasun Perera" required
+                                           class="w-full rounded-xl border border-slate-300 bg-surface px-4 py-3 text-sm text-navy focus:border-coral focus:bg-white focus:outline-none focus:ring-2 focus:ring-coral/20">
+                                </div>
+                            </div>
+
+                            <!-- Delivery City -->
+                            <div>
+                                <label for="order-city" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">
+                                    Delivery City *
+                                </label>
+                                <input type="text" id="order-city" placeholder="e.g., Colombo, Kandy, Galle, Kurunegala..." required
+                                       class="w-full rounded-xl border border-slate-300 bg-surface px-4 py-3 text-sm text-navy focus:border-coral focus:bg-white focus:outline-none focus:ring-2 focus:ring-coral/20">
+                            </div>
+
+                            <!-- Customization Details -->
+                            <div>
+                                <label for="order-details" class="block text-xs font-bold uppercase tracking-wider text-navy mb-2">
+                                    Customization Details (Name/Text, Colors, Notes) *
+                                </label>
+                                <textarea id="order-details" rows="3" required
+                                          placeholder="Tell us what name/text to print, preferred colors, or items you want inside your gift box..."
+                                          class="w-full rounded-xl border border-slate-300 bg-surface px-4 py-3 text-sm text-navy focus:border-coral focus:bg-white focus:outline-none focus:ring-2 focus:ring-coral/20"></textarea>
+                            </div>
+
+                            <!-- Submit Button -->
+                            <button type="submit"
+                                    class="w-full flex items-center justify-center gap-2.5 bg-coral hover:bg-coral-hover text-white font-bold text-base py-4 px-6 rounded-2xl shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer">
+                                <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                                Send Order Inquiry via WhatsApp
+                            </button>
+
+                            <p class="text-center text-xs text-slate-400">
+                                Clicking above will open WhatsApp with your structured inquiry ready to send.
+                            </p>
+                        </form>
+                    </div>
+
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         5. WHY CHOOSE ZENTRA.LK SECTION
+    ====================================================================== -->
+    <section id="why-zentra" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-14">
+                <span class="text-xs font-bold uppercase tracking-[0.2em] text-coral">Why Zentra.lk</span>
+                <h2 class="font-heading font-extrabold text-3xl sm:text-4xl text-navy mt-2">
+                    Going Beyond Ordinary
+                </h2>
+                <p class="text-slate-600 mt-3 text-sm sm:text-base">
+                    We believe gifting and custom merchandise should feel thoughtful, well-crafted, and effortless from start to finish.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                
+                <!-- Highlight 1 -->
+                <div class="p-8 rounded-3xl bg-surface border border-slate-100 hover:border-coral/30 transition-colors">
+                    <div class="w-14 h-14 rounded-2xl bg-navy text-white flex items-center justify-center mb-6 shadow-sm">
+                        <svg class="w-7 h-7 text-coral" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy">Personal Touch</h3>
+                    <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+                        100% tailored to your vision. From custom names and photos to curated box contents, every order is made uniquely yours.
+                    </p>
+                </div>
+
+                <!-- Highlight 2 -->
+                <div class="p-8 rounded-3xl bg-surface border border-slate-100 hover:border-coral/30 transition-colors">
+                    <div class="w-14 h-14 rounded-2xl bg-navy text-white flex items-center justify-center mb-6 shadow-sm">
+                        <svg class="w-7 h-7 text-coral" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy">Quality Craftsmanship</h3>
+                    <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+                        Premium materials, rich colors, and crisp, durable printing that ensures your gifts and apparel look executive-grade.
+                    </p>
+                </div>
+
+                <!-- Highlight 3 -->
+                <div class="p-8 rounded-3xl bg-surface border border-slate-100 hover:border-coral/30 transition-colors">
+                    <div class="w-14 h-14 rounded-2xl bg-navy text-white flex items-center justify-center mb-6 shadow-sm">
+                        <svg class="w-7 h-7 text-coral" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 8h14M5 8a2 2 0 110-4h14a2 2 0 110 4M5 8v10a2 2 0 002 2h10a2 2 0 002-2V8m-9 4h4"/>
+                        </svg>
+                    </div>
+                    <h3 class="font-heading font-bold text-xl text-navy">Islandwide Delivery</h3>
+                    <p class="text-slate-600 text-sm mt-2.5 leading-relaxed">
+                        Secure protective packaging and reliable doorstep courier delivery anywhere across Sri Lanka, right on schedule.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- =====================================================================
+         6. FOOTER
+    ====================================================================== -->
+    <footer id="contact" class="bg-navy text-white pt-16 pb-10">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-10 pb-12 border-b border-white/10">
+                
+                <!-- Brand Info -->
+                <div class="md:col-span-5 space-y-4">
+                    <a href="#home" class="inline-flex items-center gap-3">
+                        <div class="w-11 h-11 rounded-xl bg-white flex items-center justify-center">
+                            <svg viewBox="0 0 64 64" class="w-8 h-8" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M14 14H50L44 22H14V14Z" fill="#0B1F3A"/>
+                                <path d="M20 42H50V50H14L20 42Z" fill="#0B1F3A"/>
+                                <path d="M43 18L49 24L25 48L17 50L19 42L43 18Z" fill="#0B1F3A"/>
+                                <path d="M18 49L24 43" stroke="#FFFFFF" stroke-width="1.8" stroke-linecap="round"/>
+                                <path d="M32 29C28 24 22 25 23 30C24 33 29 32 32 29Z" fill="#F26444"/>
+                                <path d="M32 29C36 24 42 25 41 30C40 33 35 32 32 29Z" fill="#F26444"/>
+                                <path d="M31 30L26 38L30 37L32 31Z" fill="#F26444"/>
+                                <path d="M33 30L38 38L34 37L32 31Z" fill="#F26444"/>
+                                <circle cx="32" cy="29.5" r="2.2" fill="#0B1F3A"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <span class="font-heading font-extrabold text-xl tracking-tight text-white block leading-none">
+                                Zentra<span class="text-coral">.lk</span>
+                            </span>
+                            <span class="text-[10px] font-bold tracking-[0.2em] text-coral uppercase mt-1 block">
+                                Beyond Ordinary
+                            </span>
+                        </div>
+                    </a>
+                    <p class="text-slate-300 text-sm max-w-sm leading-relaxed">
+                        Your destination in Sri Lanka for personalized gift boxes, birthday packs, stationery, custom mugs, and T-shirt printing.
+                    </p>
+                </div>
+
+                <!-- Quick Links -->
+                <div class="md:col-span-3 space-y-3">
+                    <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-coral">Quick Links</h4>
+                    <ul class="space-y-2.5 text-sm text-slate-300">
+                        <li><a href="#home" class="hover:text-white transition-colors">Home</a></li>
+                        <li><a href="#products" class="hover:text-white transition-colors">Products & Collection</a></li>
+                        <li><a href="#custom-order" class="hover:text-white transition-colors">Custom Order Builder</a></li>
+                        <li><a href="#why-zentra" class="hover:text-white transition-colors">Why Choose Us</a></li>
+                    </ul>
+                </div>
+
+                <!-- Contact & Social -->
+                <div class="md:col-span-4 space-y-4">
+                    <h4 class="font-heading font-bold text-sm uppercase tracking-wider text-coral">Get In Touch</h4>
+                    <p class="text-sm text-slate-300">
+                        DM or WhatsApp us for pricing, custom mockups, and orders:
+                    </p>
+                    <a href="https://wa.me/94768059899" target="_blank" rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2.5 bg-white/10 hover:bg-coral text-white font-semibold text-sm px-4 py-3 rounded-xl transition-colors">
+                        <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/></svg>
+                        +94 76 805 9899 (076 805 9899)
+                    </a>
+
+                    <!-- Social Media Placeholders -->
+                    <div class="flex items-center gap-3 pt-2">
+                        <a href="#contact" aria-label="Zentra.lk Facebook" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-coral flex items-center justify-center transition-colors">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"/></svg>
+                        </a>
+                        <a href="#contact" aria-label="Zentra.lk Instagram" class="w-10 h-10 rounded-xl bg-white/10 hover:bg-coral flex items-center justify-center transition-colors">
+                            <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-slate-400 gap-4">
+                <p>&copy; <span id="current-year"></span> Zentra.lk — Beyond Ordinary. All rights reserved.</p>
+                <p>Crafted with care in Sri Lanka 🇱🇰</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- =====================================================================
+         FLOATING WHATSAPP BUTTON (BOTTOM RIGHT)
+    ====================================================================== -->
+    <a href="https://wa.me/94768059899?text=Hi%20Zentra.lk!%20I%20would%20like%20to%20inquire%20about%20an%20order."
+       target="_blank" rel="noopener noreferrer" aria-label="Chat with Zentra.lk on WhatsApp"
+       class="fixed bottom-6 right-6 z-50 flex items-center gap-2.5 bg-[#25D366] hover:bg-[#20BD5A] text-white font-bold text-sm px-4 py-3.5 rounded-full shadow-xl hover:scale-105 transition-all duration-200">
+        <sv
